@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tasty Bites</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header>
+    <div class="container">
+      <h1><p>Welcome to <strong>Tasty Bites</strong>🍕🍔🍟</p></h1>
+      <!-- Navigation Bar -->
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#menu"> Menu</a>
+    <a href="#blog">Blog</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </nav>
+    </div> 
+  </header>
+
+  <!--Home Section-->
+  <section class="menu">
+       <section id="home">
+  <div class="home-wrapper">
+    <div class="home-text">
+    <div class="container"> 
+      <h2 class="section-title">Our Popular Dishes</h2>
+      <div class="menu-items">
+        <div class="food-card">
+          <img src="https://via.placeholder.com/200x150" alt="Burger">
+          <h3>Cheese Burger</h3>
+          <img src="https://embed.widencdn.net/img/beef/s3ccow03qm/1120x840px/Mushroom-Swiss-Burger-with-Jalapeno-Aioli_FY22_3.tif?keep=c&u=7fueml"alt="cheese burger" width="310" height="250">
+        </div>
+        <div class="food-card">
+          <img src="https://via.placeholder.com/200x150" alt="Pizza">
+          <h3>Italian pizza</h3>
+          <img src="https://homeslyce.com/wp-content/uploads/elementor/thumbs/traditional-italian-pizza-toppings-qtvsd951op28k9oxzcv6la50rh8qao466vo404t39g.jpg" width="300" height="250">
+          </div>
+        <div class="food-card">
+          <img src="https://via.placeholder.com/200x150" alt="Pasta">
+          <h3>Masala Pasta</h3>
+          <img src="https://www.madhuseverydayindian.com/wp-content/uploads/2021/12/masala-mac-and-cheese.jpg" width="300" height="250">
+          <div.\>
+          </div.>
+        </div>
+      </div>
+    </div>
+
+
+    <!--Menu section-->
+  <section class="menu-section" id="menu">
+  <h2>Some Other Delicious Menu</h2>
+  <div class="menu-grid">
+    <div class="menu-item">
+      <img src="https://thebranddeco.com/cdn/shop/articles/4-Cheese_Pizza_2.jpg?v=1586458446" alt="Pizza" height="175">
+      <h3>Cheese Pizza</h3>
+      <p>Classic cheese pizza with fresh mozzarella and tomato sauce.</p>
+      <span>₹190</span>
+    </div>
+    <div class="menu-item">
+      <img src="https://accro.fr/wp-content/uploads/2021/08/accro-recette-burger-vegetarien-1-1600x800-c-default.jpg" alt="Burger" height="175">
+      <h3>Veggie Burger</h3>
+      <p>Healthy burger with a spicy veggie patty and fresh toppings.</p>
+      <span>₹130</span>
+    </div>
+    <div class="menu-item">
+      <img src="https://media.istockphoto.com/id/1224646193/photo/chicken-alfredo-parmesan-penne-pasta-with-spinach.jpg?s=612x612&w=0&k=20&c=LhSvdJnGqqMTvY0yJovdG0rPwji1g5wNAKUgLYqJBhw=" alt="Pasta">
+      <h3>White Sauce Pasta</h3>
+      <p>Creamy and delicious penne pasta with white sauce and herbs.</p>
+      <span>₹180</span>
+    </div>
+    <div class="menu-item">
+      <img src="https://www.kyleecooks.com/wp-content/uploads/2020/08/Brownie-Waffles-35.jpg" alt="Waffle">
+      <h3>Waffle</h3>
+      <p>Hot and delicious with some extra creamy</p>
+      <span>₹155</span>
+    </div>
+    <div class="menu-item">
+      <img src="https://media.istockphoto.com/id/1401150816/photo/two-glasses-of-lemonade-with-mint-and-lemons.jpg?s=612x612&w=0&k=20&c=LuuInHwGO11q3aBbAmyMy4JvZ3njV4R0IRE10klTLew=" alt="Drink">
+      <h3>Fresh Lemonade</h3>
+      <p>Cool and refreshing homemade lemonade with mint.</p>
+      <span>₹70</span>
+    </div>
+      <div class="menu-item">
+      <img src="https://www.shutterstock.com/image-photo/table-scene-variety-delicious-foods-600nw-2274282793.jpg" alt="combo">
+      <h3>Combo</h3>
+      <p>all delicious food added in this combo</p>
+      <span>₹450</span>
+    </div>
+    </div>
+  </div>
+</section>
+
+
+<!--Order-->
+<div class="order-container">
+    <h1>Order Your Food</h1>
+    <form action="/submit-order" method="post">
+      <label for="food">Select a Dish:</label>
+      <select name="food" id="food">
+        <option value="burger">Cheese Burger</option>
+        <option value="pizza">Itallian Pizza</option>
+        <option value="pasta">Masala pasta</option>
+        <option value="pizza">cheese Pizza</option>
+        <option value="burger">Veggie Burger</option>
+        <option value="pasta">White Sauce Pasta</option>
+        <option value="waffle">Waffle</option>
+        <option value="juice">Fresh Lemonade</option>
+        <option value="Combo">Combo</option>
+
+      </select>
+
+      <label for="quantity">Quantity:</label>
+      <input type="number" id="quantity" name="quantity" min="1" max="10" value="1">
+
+      <label for="notes">Special Instructions:</label>
+      <textarea id="notes" name="notes" placeholder="e.g. No mayo, extra cheese"></textarea>
+
+      <input type="submit" value="Place Order">
+    </form>
+  </div>
+
+
+  <!--Blogs Section-->
+  <header class="header">
+    <h1>Our Restuarant</h1>
+   </header>
+   <section id="blog">
+  <div class="blog-wrapper">
+    <div class="blog-text">
+
+<main class="blogs">
+    <section class="blog-card">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTudBiM4O3iTq8JIsVlxxGsht9_n4oLKwZN3w&s" alt="image 1">
+      <div class="blog-content">
+        <h2> </h2>
+        <p>Master the art of making pasta at home with these chef-approved secrets. It’s easier than you think!</p>
+        <a href="#">Read More</a>
+      </div>
+    </section>
+
+    <section class="blog-card">
+      <img src="https://static.vecteezy.com/system/resources/previews/026/558/800/non_2x/empty-inside-restaurant-kitchen-view-foodgraphy-ai-generated-free-photo.jpg" alt="image 2">
+      <div class="blog-content">
+        <h2> </h2>
+        <p>Fresh, crunchy, and packed with flavor—these salad ideas are perfect for hot days and healthy diets.</p>
+        <a href="#">Read More</a>
+      </div>
+    </section>
+
+    <section class="blog-card">
+      <img src="https://restaurantindia.s3.ap-south-1.amazonaws.com/s3fs-public/2023-06/Vietnom.jpg" alt="Desserts">
+      <div class="blog-content">
+        <h2></h2>
+        <p>Indulge in these delicious dessert ideas that are always a hit at parties and dinner tables.</p>
+        <a href="#">Read More</a>
+      </div>
+    </section>
+  </main>
+
+  
+
+
+<!--about Section-->
+<section id="about">
+  <div class="about-wrapper">
+    <div class="about-text">
+      <h2>About <span>Our Tasty Bites</span></h2>
+      <p>We are passionate about serving food that not only tastes great but also warms your soul. Since our opening, we've focused on quality, service, and the satisfaction of our customers.</p>
+
+      <div class="achievements">
+        <div class="achievement">
+          <i class="fas fa-utensils"></i>
+          <h3>61+</h3>
+          <p>Dishes Served</p>
+        </div>
+        <div class="achievement">
+          <i class="fas fa-users"></i>
+          <h3>1,000+</h3>
+          <p>Happy Customers</p>
+        </div>
+        <div class="achievement">
+          <i class="fas fa-star"></i>
+          <h3>4.9/5</h3>
+          <p>Customer Rating</p>
+        </div>
+      </div>
+
+      <blockquote>
+        <i class="fas fa-quote-left"></i>
+        <p>“Food is symbolic of love when words are inadequate.”</p>
+        <cite>– Alan D. Wolfelt</cite>
+      </blockquote>
+    </div>
+
+    <div class="about-chef">
+      <img src="https://img.freepik.com/free-vector/coloured-chefdesign_1152-72.jpg" alt="Chef Image">
+      <h4>Chef Antonio Rossi</h4>
+      <p>Master Chef with 20+ years of culinary experience</p>
+    </div>
+  </div>
+</section>
+
+
+<!--Contact Section-->
+  <section id="contact">
+  <div class="contact-wrapper">
+    <div class="contact-info">
+      <h2>Get in Touch</h2>
+      <p>We'd love to hear from you! Whether it's a question, feedback, or reservation reach out anytime.</p>
+      
+      <ul>
+        <li><i class="fas fa-map-marker-alt"></i> 123 Food Street, Flavor Town</li>
+        <li><i class="fas fa-phone-alt"></i> +91 1234567890</li>
+        <li><i class="fas fa-envelope"></i> contact@tastybites.com</li>
+        <li><i class="fas fa-clock"></i> Mon - Sun: 10:00 AM - 11:00 PM</li>
+      </ul>
+    </div>
+
+    <div class="contact-form">
+      <form>
+        <input type="text" placeholder="Your Name" required>
+        <input type="mobile no" placeholder="Your Mobile No" required>
+        <input type="email" placeholder="Your Email" required>
+        <textarea placeholder="Your Message" rows="4" required></textarea>
+        <button type="submit">Send Message</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+    <p>© 2025 Foodie Delight | All Rights Reserved</p>
+  </footer>
+
+</section>
+</body>
+</html>
+
+
+    
